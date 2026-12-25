@@ -118,6 +118,19 @@ function App() {
             <div className="date-chip"><span>◷</span> Sesongoversikt · Demo</div>
           </section>
 
+          <section className="balance-feature" aria-label="Din virtuelle saldo">
+            <div className="balance-copy">
+              <div className="balance-kicker"><span className="balance-symbol">P</span> DIN SPILLVALUTA</div>
+              <div className="balance-number">0 <span>PG-poeng</span></div>
+              <p>Dette er din virtuelle saldo. Du samler poeng gjennom spillet – helt uten innskudd eller innsats.</p>
+            </div>
+            <div className="balance-side">
+              <span className="balance-side-label">BARE I SPILLET</span>
+              <strong>Ingen pengeverdi</strong>
+              <span>Poeng trekkes aldri fra når du bommer på en prediksjon.</span>
+            </div>
+          </section>
+
           <section className="stats-grid" aria-label="Din oversikt">
             <article className="stat-card">
               <div className="stat-top"><span>AKTIVE PREDIKSJONER</span><span className="stat-icon">◎</span></div>
