@@ -101,7 +101,7 @@ function App() {
             <span className="brand-mark">P</span>
             <strong>Pengegrisen <span>SPORT</span></strong>
           </div>
-          <div className="breadcrumb">PENGEGGRISEN SPORT <span>/</span> {pageTitle.toUpperCase()}</div>
+          <div className="breadcrumb">PENGEGRISEN SPORT <span>/</span> {pageTitle.toUpperCase()}</div>
           <div className="topbar-right">
             <span className="demo-pill"><i /> DEMO-VISNING</span>
             <button className="profile-button" aria-label="Profil">PG</button>
